@@ -1,0 +1,1 @@
+CS6102 - Exploration in Artificial Intelligence: Experiments 1 to 13\nEach experiment is provided as a separate .py file.\n\nInstall required libraries with: pip install numpy pandas matplotlib\nExperiments 8-13 require their corresponding CSV input files from the lab manual. Keep each CSV in the same working folder as its program.\n
